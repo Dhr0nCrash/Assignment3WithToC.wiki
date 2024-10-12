@@ -3,7 +3,7 @@ This is a test page for Team 3 Asignment #3: Building a wiki page witht Table of
 
 
 ## Table of Contents: 
-- [home 1](./wiki/Home-1)
+- [home 1](./wiki/Home-1.md)
 - [Home 2](./home-2.md)
 - [Home 3](https://github.com/Dhr0nCrash/Assignment3WithToC/wiki/home3.md)
   ## Overview
